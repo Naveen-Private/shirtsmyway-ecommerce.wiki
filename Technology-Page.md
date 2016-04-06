@@ -12,7 +12,7 @@ First you need to download the source code of CodeIgniter from [CodeIgniter](htt
 
 ### How add the external files to the CodeIgniter
 
-On the CodeIgniter folder you have three folders names application,system and user_guide. All the development work goes into application folder. To access the external js,css or image files you have to created the folder named **assets** and segregate folder structure inside of it. To access these files inside your php file you have mentioned the root starts with assets/js or assets/css etc followed by your resource name.
+On the CodeIgniter folder you have three folders named application,system and user_guide. All the development work goes into application folder. To access the external js,css or image files you have to created the folder named **assets** and segregate folder structure inside of it. To access these files inside your php file you have mentioned the root starts with assets/js or assets/css etc followed by your resource name.
 
 ### How to get rid of index.php in the url while displaying the page
 
