@@ -18,9 +18,9 @@ On the CodeIgniter folder you have three folders named application,system and us
 
 On the first note you have to create the .htaccess file outside of application folder and it should have the following content.
 
-RewriteEngine On
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^(.*)$ index.php/$1 [L]
+`RewriteEngine On`
+`RewriteCond %{REQUEST_FILENAME} !-f`
+`RewriteCond %{REQUEST_FILENAME} !-d`
+`RewriteRule ^(.*)$ index.php/ [L]`
 
 If you add the above piece of code to the .htaccess file then you no need to enter the index.php in your url and you can feel free to start the url with **domain-name/controllername/methodname** . 
