@@ -1,4 +1,4 @@
-# Technology Stack:
+## Technology Stack:
 
 To develop the shirtsmyway online ecommerce portal we are using the following technology stack
 
